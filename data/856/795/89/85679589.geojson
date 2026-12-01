@@ -220,7 +220,7 @@
         "iso:code":"TW-TAO",
         "qs_pg:id":1135410,
         "unlc:id":"TW-TAO",
-        "wd:id":"Q401325"
+        "wd:id":"Q115256"
     },
     "wof:concordances_official":"iso:code",
     "wof:country":"TW",
@@ -240,7 +240,7 @@
     "wof:lang_x_spoken":[
         "zho"
     ],
-    "wof:lastmodified":1695884875,
+    "wof:lastmodified":1796136281,
     "wof:name":"Taoyuan",
     "wof:parent_id":1108808543,
     "wof:placetype":"region",
